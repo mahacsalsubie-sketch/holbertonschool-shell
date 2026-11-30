@@ -7,3 +7,4 @@
 5-execute: Adds execute permission to the file owner.
 6-multiple_permissions: Adds execute and read permissions.
 7-everybody: Adds execute permission for everyone.
+8-James_Bond: Sets file permissions to 007.
