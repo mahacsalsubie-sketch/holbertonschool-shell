@@ -4,3 +4,4 @@
 2-groups: Prints the current user groups.
 3-new_owner: Changes the owner of hello to betty.
 4-empty: Creates an empty file called hello.
+5-execute: Adds execute permission to the file owner.
